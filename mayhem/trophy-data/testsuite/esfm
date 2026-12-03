@@ -1,0 +1,14 @@
+<!--sig-->
+<trophyconf version="1.1">
+ <title-name>Test</title-name>
+ <trophy id="000" hidden="no" ttype="P" pid="-1">
+  <name>All of it</name>
+  <detail>Everything.</detail>
+ </trophy>
+ <trophy id="001" hidden="yes" ttype="G" pid="000">
+  <name>Fish &amp; Chips</name>
+  <detail>A &quot;test&quot;.</detail>
+ </trophy>
+ <trophy id="002" hidden="no" ttype="B" pid="000"/>
+</trophyconf>
+

@@ -1,0 +1,11 @@
+project: savantenvs/bloodborne_pc
+target: settings-ini
+
+cmds:
+  - cmd: /mayhem/mayhem/out/settings-ini
+    libfuzzer: true
+    timeout: 10
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/settings-ini/testsuite

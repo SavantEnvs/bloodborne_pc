@@ -1,0 +1,11 @@
+project: savantenvs/bloodborne_pc
+target: cp-decoder
+
+cmds:
+  - cmd: /mayhem/mayhem/out/cp-decoder
+    libfuzzer: true
+    timeout: 10
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/cp-decoder/testsuite

@@ -1,0 +1,11 @@
+project: savantenvs/bloodborne_pc
+target: trophy-data
+
+cmds:
+  - cmd: /mayhem/mayhem/out/trophy-data
+    libfuzzer: true
+    timeout: 10
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/trophy-data/testsuite
